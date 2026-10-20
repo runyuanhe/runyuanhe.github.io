@@ -9,8 +9,8 @@ profile:
   image: prof_pic.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Gateway, UC Berkeley</p>
-    <p>Berkeley, CA 94720</p>
+    <p>The Chinese University of Hong Kong, Shenzhen</p>
+    <p>Longgang, Shenzhen 518172, China</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -26,7 +26,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a senior undergraduate researcher in Computer Science at the [UC Berkeley Sky Computing Lab](https://sky.cs.berkeley.edu/), completing my undergraduate studies at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en). I conduct research under the supervision of [Prof. Alvin Cheung](https://people.eecs.berkeley.edu/~akcheung/), with strong interests in database systems and large language models. I am actively seeking Ph.D. opportunities.
+I am a senior undergraduate in Computer Science at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en), and a visiting undergraduate researcher at the [UC Berkeley Sky Computing Lab](https://sky.cs.berkeley.edu/). I conduct research under the supervision of [Prof. Alvin Cheung](https://people.eecs.berkeley.edu/~akcheung/), with strong interests in database systems and large language models. I am actively seeking Ph.D. opportunities.
 
 My research spans LLM agents, machine learning systems, and databases. I develop methods for generating coding tasks and improving agents, alongside systems that make LLM workloads more efficient and database testing more reliable.
 
