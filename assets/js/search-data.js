@@ -11,24 +11,12 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Papers on coding agents, machine learning systems, and databases. An asterisk indicates equal contribution.",
+          description: "Research in LLM agents, machine learning systems, and databases.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "news-frontiersmith-was-selected-for-a-spotlight-at-neurips-2026",
-          title: 'FrontierSmith was selected for a spotlight at NeurIPS 2026.',
-          description: "",
-          section: "News",},{id: "news-morrila-our-work-on-optimizing-hybrid-query-plans-was-accepted-to-sigmod-2027",
-          title: 'Morrila, our work on optimizing hybrid query plans, was accepted to SIGMOD 2027....',
-          description: "",
-          section: "News",},{id: "news-we-introduced-frontiercs-2-on-the-berkeley-ai-research-blog",
-          title: 'We introduced FrontierCS 2 on the Berkeley AI Research blog.',
-          description: "",
-          section: "News",},{id: "news-codepth-was-accepted-to-iclr-2027",
-          title: 'CoDepth was accepted to ICLR 2027.',
-          description: "",
-          section: "News",},{
+        },{
       id: 'light-theme',
       title: 'Change theme to light',
       description: 'Change the theme of the site to Light',
