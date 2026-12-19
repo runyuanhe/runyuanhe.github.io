@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Research in LLM agents, machine learning systems, and databases.
+description: Papers on coding agents, machine learning systems, and databases. An asterisk indicates equal contribution.
 nav: true
 nav_order: 1
 ---

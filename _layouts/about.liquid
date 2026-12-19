@@ -14,7 +14,16 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.subtitle %}
+      <p class="desc">{{ page.subtitle }}</p>
+    {% endif %}
+    <nav class="profile-links" aria-label="Contact and research profiles">
+      <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+      <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+      <a href="{{ site.data.socials.huggingface.url }}">Hugging Face</a>
+      <a href="{{ site.data.socials.dblp_url }}">DBLP</a>
+    </nav>
   </header>
 
   <article>
@@ -28,10 +37,9 @@ layout: default
             {% assign profile_image_class = 'img-fluid z-depth-1
       rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) 270px, (min-width: 576px) 30vw, 210px{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Runyuan He"
             cache_bust=true
           %}
         {% endif %}
@@ -46,7 +54,7 @@ layout: default
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -62,9 +70,10 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
+      <p><a href="{{ '/publications/' | relative_url }}">All publications →</a></p>
     {% endif %}
 
     <!-- Social -->

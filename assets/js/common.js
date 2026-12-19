@@ -1,20 +1,30 @@
+// Keep paper controls usable even if a third-party script fails to load.
+document.addEventListener("click", (event) => {
+  const button = event.target.closest(".publication-row button[aria-controls]");
+  if (!button) return;
+  const expanding = button.getAttribute("aria-expanded") !== "true";
+
+  if (button.classList.contains("more-authors")) {
+    document.getElementById(button.getAttribute("aria-controls")).hidden = !expanding;
+    button.setAttribute("aria-expanded", String(expanding));
+    button.firstElementChild.hidden = expanding;
+    button.lastElementChild.hidden = !expanding;
+    return;
+  }
+
+  button
+    .closest(".links")
+    .querySelectorAll("button[aria-controls]")
+    .forEach((control) => {
+      const open = control === button && expanding;
+      const panel = document.getElementById(control.getAttribute("aria-controls"));
+      panel.hidden = !open;
+      panel.classList.toggle("open", open);
+      control.setAttribute("aria-expanded", String(open));
+    });
+});
+
 $(document).ready(function () {
-  // add toggle functionality to abstract, award and bibtex buttons
-  $("a.abstract").click(function () {
-    $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
-  });
-  $("a.award").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
-  });
-  $("a.bibtex").click(function () {
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".award.hidden.open").toggleClass("open");
-    $(this).parent().parent().find(".bibtex.hidden").toggleClass("open");
-  });
   $("a").removeClass("waves-effect waves-light");
 
   // bootstrap-toc
