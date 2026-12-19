@@ -2,19 +2,23 @@
 layout: about
 title: about
 permalink: /
+subtitle: <a href='https://www.cuhk.edu.cn/en'>CUHK-Shenzhen</a> · <a href='https://berkeley.edu/'>UC Berkeley</a>
 
 profile:
   align: right
   image: prof_pic.png
   image_circular: false # crops the image to make it circular
+  more_info: >
+    <p>The Chinese University of Hong Kong, Shenzhen</p>
+    <p>Longgang, Shenzhen 518172, China</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: false
+social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true
-  scrollable: false
-  limit: 4
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
@@ -22,10 +26,23 @@ latest_posts:
   limit: 3
 ---
 
-I'm a visiting undergraduate researcher at [UC Berkeley’s Sky Computing Lab](https://sky.cs.berkeley.edu/), where I work with [Prof. Alvin Cheung](https://people.eecs.berkeley.edu/~akcheung/). I'm also a senior studying Computer Science and Engineering at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en).
+I am a senior undergraduate in Computer Science at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en), and a visiting undergraduate researcher at the [UC Berkeley Sky Computing Lab](https://sky.cs.berkeley.edu/). I conduct research under the supervision of [Prof. Alvin Cheung](https://people.eecs.berkeley.edu/~akcheung/), with strong interests in database systems and large language models. I am actively seeking Ph.D. opportunities.
 
-I study how coding agents learn to solve harder problems. With [CoDepth](#fang2027codepth), we combine several coding tasks and test whether a model can solve them together. [FrontierSmith](https://frontier-cs.org/blog/frontiersmith/) turns contest problems into open-ended training tasks. In [FrontierCS 2](https://frontier-cs.org/), we ask whether agents can improve on published research results by working directly in the authors' codebases.
+My research spans LLM agents, machine learning systems, and databases. I develop methods for generating coding tasks and improving agents, alongside systems that make LLM workloads more efficient and database testing more reliable.
 
-I also work on [parallel prompt learning](https://arxiv.org/abs/2604.04247), [efficient inference for multi-turn agents](https://arxiv.org/abs/2511.02230), and database systems. I'm looking for Ph.D. opportunities.
+Recent work includes [FrontierSmith](https://arxiv.org/abs/2605.14445), accepted as a NeurIPS 2026 Spotlight (0.95%), [Combee](https://arxiv.org/abs/2604.04247) for scaling prompt learning, and [Continuum](https://arxiv.org/abs/2511.02230) for multi-turn agent scheduling.
 
-I got my start in competitive programming. My team placed 24th at the 2024 ICPC World Finals and 8th in the Huawei Challenge. I also won ICPC regional gold medals in 2023 and 2024 and a silver medal at China's National Olympiad in Informatics in 2021.
+Open-source models from my recent work are available on [Hugging Face](https://huggingface.co/runyuanhe), and code/preprints are on [GitHub](https://github.com/momoway), [Google Scholar](https://scholar.google.com/citations?user=ZOaOjkMAAAAJ), and [DBLP](https://dblp.org/pid/401/7590.html).
+
+## Research Interests
+
+- LLM agents: open-ended coding, training data synthesis, and self-improvement.
+- Machine learning systems: efficient inference and scheduling for multi-turn agents.
+- Database systems: automated testing and query optimization with LLMs.
+
+## Selected Achievements
+
+- 🥈 Silver Medalist - The 38th National Olympiad in Informatics (NOI 2021)
+- 🌍 24th Place - The 48th ICPC World Final 2024
+- 🏆 8th Place - The 48th ICPC World Final Huawei Challenge 2024
+- 🥇 Gold Medalist - ICPC Regional 2023/2024
