@@ -749,13 +749,6 @@ footer.sticky-bottom {
     li {
       margin-bottom: 1rem;
 
-      .preview {
-        display: block;
-        width: 100%;
-        height: auto;
-        object-fit: contain;
-      }
-
       .publication-row {
         margin-bottom: 2rem;
         align-items: flex-start;
@@ -1238,6 +1231,18 @@ nav[data-toggle="toc"] {
 
 .unloaded {
   display: none !important;
+}
+
+// Medium Zoom moves a copy of the image outside the publication list.
+.publication-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.11);
 }
 
 .medium-zoom-overlay,
